@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24144776.svg)](https://doi.org/10.5281/zenodo.24144776)
 [![aiXiv](https://img.shields.io/badge/aiXiv-2611.01165-4b5563.svg)](https://aixiv.online/abs/2611.01165)
-[![Hexagon](https://img.shields.io/badge/hexagon-2611.00342_(in_moderation)-9ca3af.svg)](https://hexagonmath.org/)
+[![Hexagon](https://img.shields.io/badge/hexagon-2611.00342-4b5563.svg)](https://hexagonmath.org/2611.00342v1)
 [![Lean 4](https://img.shields.io/badge/Lean_4-all_theorems_formalized-2f6f4f.svg)](lean/)
 [![Palomar](https://img.shields.io/badge/Palomar-PALOMAR--2026--11--11--000007-1f4e79.svg)](https://palomar-registry.org/entry?id=PALOMAR-2026-11-11-000007&version=1)
 
@@ -15,7 +15,7 @@
 | Paper (PDF) | [`paper/countable-hyperspaces-regular-subcontinua.pdf`](paper/countable-hyperspaces-regular-subcontinua.pdf) |
 | Zenodo | [doi:10.5281/zenodo.24144777](https://doi.org/10.5281/zenodo.24144777) (all versions: [10.5281/zenodo.24144776](https://doi.org/10.5281/zenodo.24144776)) |
 | aiXiv preprint | [aiXiv:2611.01165](https://aixiv.online/abs/2611.01165) [math.GN] |
-| Hexagon preprint | hexagon:2611.00342, submitted 11 November 2026, awaiting moderation |
+| Hexagon preprint | [hexagon:2611.00342v1](https://hexagonmath.org/2611.00342v1) [math.GN], accepted and published 12 November 2026 ([PDF](https://hexagonmath.org/pdf/2611.00342v1)) |
 | Lean formalization | [`lean/`](lean/), with the main theorem `RegularSubcontinua.no_continuum_with_regular_hyperspace_rat` |
 | Review and verification | [`REVIEW_AND_VERIFICATION.md`](REVIEW_AND_VERIFICATION.md) |
 | Palomar registry | [PALOMAR-2026-11-11-000007 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-11-000007&version=1), registered 11 November 2026 from commit [`959fb91`](https://github.com/LucasAlves8Sp/On-the-Structure-of-Countable-Hyperspaces-of-Regular-Subcontinua/tree/959fb91b14b6eaf038f9042183ed2f021904e0ce) of the branch [`palomar`](https://github.com/LucasAlves8Sp/On-the-Structure-of-Countable-Hyperspaces-of-Regular-Subcontinua/tree/palomar) |
@@ -107,7 +107,7 @@ lake env lean CheckAxioms.lean
 
 ## How to cite
 
-Lucas Alves de Almeida, *On the structure of countable hyperspaces of regular subcontinua*, preprint, Zenodo, 2026. [doi:10.5281/zenodo.24144776](https://doi.org/10.5281/zenodo.24144776). Also available as [aiXiv:2611.01165](https://aixiv.online/abs/2611.01165).
+Lucas Alves de Almeida, *On the structure of countable hyperspaces of regular subcontinua*, preprint, Zenodo, 2026. [doi:10.5281/zenodo.24144776](https://doi.org/10.5281/zenodo.24144776). Also available as [aiXiv:2611.01165](https://aixiv.online/abs/2611.01165) and [hexagon:2611.00342v1](https://hexagonmath.org/2611.00342v1).
 
 To cite the registered Lean formalization: Lucas Alves de Almeida, *On the structure of countable hyperspaces of regular subcontinua*, Palomar, [PALOMAR-2026-11-11-000007 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-11-000007&version=1), 2026.
 
@@ -123,7 +123,7 @@ The concept DOI above always resolves to the latest version.
   title     = {On the structure of countable hyperspaces of regular subcontinua},
   year      = {2026},
   publisher = {Zenodo},
-  note      = {Preprint, aiXiv:2611.01165},
+  note      = {Preprint, aiXiv:2611.01165, hexagon:2611.00342v1},
   doi       = {10.5281/zenodo.24144776},
   url       = {https://doi.org/10.5281/zenodo.24144776}
 }
@@ -139,4 +139,4 @@ The concept DOI above always resolves to the latest version.
 
 ## Status
 
-No independent expert has yet verified the proofs, and no human has yet compared the Lean statements with the paper. The Lean formalization proves every theorem of the paper against the definitions in `lean/Challenge.lean`; the examples and remarks are not formalized. It is registered in Palomar (PALOMAR-2026-11-11-000007), where the proof was mechanically verified and the statements passed an automated, non-human review. The Hexagon moderation is pending.
+No independent expert has yet verified the proofs, and no human has yet compared the Lean statements with the paper. The Lean formalization proves every theorem of the paper against the definitions in `lean/Challenge.lean`; the examples and remarks are not formalized. It is registered in Palomar (PALOMAR-2026-11-11-000007), where the proof was mechanically verified and the statements passed an automated, non-human review. It is published on Hexagon as hexagon:2611.00342v1.
